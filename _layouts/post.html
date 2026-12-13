@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="post">
+  <p class="post-date"><a href="/journal/">&larr; Journal</a></p>
+  <h2>{{ page.title }}</h2>
+  {% if page.covers %}<p class="post-meta">{{ page.covers }}</p>{% endif %}
+  {% if page.summary %}<p class="post-summary">{{ page.summary }}</p>{% endif %}
+  {{ content }}
+</article>

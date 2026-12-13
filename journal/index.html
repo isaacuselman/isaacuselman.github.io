@@ -1,0 +1,14 @@
+---
+layout: default
+title: Journal
+---
+<section id="journal">
+  <h2>Journal</h2>
+  <p class="post-meta">Daily notes on the software I'm working on, newest first.</p>
+  {% for post in site.posts %}
+  <article class="post-item">
+    <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
+    {% if post.summary %}<p>{{ post.summary }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</section>

@@ -162,3 +162,32 @@ footer p {
    grid-template-columns: 48px 1fr;
    Add <img class="project-icon" src="..." alt=""> as first child of .project
 */
+
+/* === Journal === */
+
+.post-item {
+  margin-bottom: 2rem;
+}
+
+.post-item p {
+  margin: 0.25rem 0 0;
+}
+
+.post-date,
+.post-meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  color: #888;
+  margin: 0 0 0.5rem;
+}
+
+.post-summary {
+  border-left: 2px solid #6fbf8a;
+  padding-left: 1rem;
+  color: #bbb;
+  font-style: italic;
+}
+
+.post h3 {
+  margin-top: 2rem;
+}
