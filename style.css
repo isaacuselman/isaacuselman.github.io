@@ -198,3 +198,23 @@ footer p {
   background: #fff;
   border-radius: 3px;
 }
+
+.post video {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto;
+  border-radius: 3px;
+}
+
+.post figure {
+  margin: 1.5rem 0;
+}
+
+.post figcaption {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  color: #888;
+  text-align: center;
+  margin-top: 0.4rem;
+}
